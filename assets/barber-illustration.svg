@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 820" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#2B2317"/>
+    <stop offset="1" stop-color="#121212"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#F0C76A"/>
+    <stop offset="1" stop-color="#A87727"/>
+  </linearGradient>
+</defs>
+<rect width="720" height="820" fill="url(#g)"/>
+<circle cx="540" cy="160" r="220" fill="#D7A84B" opacity=".08"/>
+<circle cx="100" cy="690" r="250" fill="#D7A84B" opacity=".05"/>
+<path d="M177 693C194 553 278 476 360 476C442 476 526 553 543 693V820H177V693Z" fill="#171717" stroke="#5C4828" stroke-width="3"/>
+<ellipse cx="360" cy="310" rx="132" ry="160" fill="#B98057"/>
+<path d="M239 300C234 180 282 122 365 122C454 122 495 191 480 300C449 238 408 223 354 223C303 223 273 246 239 300Z" fill="#121212"/>
+<path d="M251 349C263 470 321 505 360 505C409 505 462 460 469 348C437 413 408 431 360 431C312 431 281 414 251 349Z" fill="#18110E"/>
+<path d="M286 365C300 397 324 413 360 413C396 413 420 397 434 365" stroke="#D7A84B" stroke-width="4" opacity=".55"/>
+<path d="M298 299C313 287 330 284 346 289M374 289C390 284 407 287 422 299" stroke="#2B1C16" stroke-width="8" stroke-linecap="round"/>
+<circle cx="322" cy="314" r="7" fill="#17110D"/><circle cx="399" cy="314" r="7" fill="#17110D"/>
+<path d="M356 316C350 343 350 359 367 363" stroke="#7D533C" stroke-width="5" stroke-linecap="round"/>
+<path d="M326 388C347 399 373 399 394 388" stroke="#6B3E30" stroke-width="5" stroke-linecap="round"/>
+<path d="M205 678H515" stroke="#D7A84B" stroke-width="4" opacity=".35"/>
+<circle cx="579" cy="640" r="70" fill="#17130D" stroke="#D7A84B" stroke-width="3"/>
+<path d="M549 613L609 667M609 613L549 667" stroke="#F0C76A" stroke-width="7" stroke-linecap="round"/>
+<circle cx="545" cy="608" r="12" stroke="#F0C76A" stroke-width="5"/>
+<circle cx="613" cy="608" r="12" stroke="#F0C76A" stroke-width="5"/>
+<text x="360" y="760" text-anchor="middle" fill="url(#gold)" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4">BARBEARIA</text>
+</svg>

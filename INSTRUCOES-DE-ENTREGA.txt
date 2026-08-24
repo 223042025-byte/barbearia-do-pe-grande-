@@ -1,0 +1,38 @@
+ENTREGA DA ATIVIDADE
+
+Arquivos principais:
+- index.html
+- style.css
+- script.js
+- README.md
+- pasta assets
+
+PASSO 1 — Testar no computador
+Abra a pasta no VS Code e execute index.html no navegador.
+Se tiver a extensão Live Server, clique com o botão direito em index.html > Open with Live Server.
+
+PASSO 2 — GitHub
+1. Entre no GitHub.
+2. Crie um repositório chamado: barbearia-do-pe-grande
+3. Envie todos os arquivos da pasta.
+4. Copie o link do repositório.
+
+PASSO 3 — Vercel
+1. Entre em vercel.com usando sua conta do GitHub.
+2. Add New > Project.
+3. Selecione barbearia-do-pe-grande.
+4. Clique em Deploy.
+5. Copie o endereço publicado.
+
+PASSO 4 — Prints
+Tire pelo menos estes prints:
+1. Hero/início do site no computador.
+2. Seção Serviços.
+3. Seção Contato.
+4. Site aberto no celular ou usando o modo responsivo do navegador.
+
+O QUE ENVIAR
+- Link do GitHub.
+- Link do Vercel.
+- README.md preenchido.
+- Capturas de tela da aplicação funcionando.
